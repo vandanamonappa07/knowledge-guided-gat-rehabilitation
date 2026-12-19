@@ -1,0 +1,38 @@
+MODEL COMPARISON (test set; mean over runs; 95% CI from disease-level cluster bootstrap)
+                                  Model  Runs  Micro_F1_mean  Micro_F1_sd  CI_low  CI_high  F1_Cognitive Stimulation Therapy  F1_Physiotherapy  F1_Neurological Rehabilitation  F1_Behavioral Therapy  F1_Auditory Rehabilitation  F1_Speech Therapy  F1_Visual Rehabilitation  HPO_GAT_minus_model  Diff_CI_low  Diff_CI_high  p_value
+    Logistic regression (word features)     1          71.45          NaN   68.79    73.90                             85.41             79.97                           75.81                  61.34                       36.36              60.25                     33.71                -1.00        -2.29          0.32     0.13
+     MLP (word + HPO-ancestor features)     5          71.37         0.74   69.08    73.97                             85.00             78.41                           72.08                  55.60                       34.32              63.18                     35.20                -1.10        -3.06          0.92     0.28
+                     HPO-GAT (proposed)     5          70.54         0.73   67.96    72.85                             84.87             77.48                           74.48                  58.82                       36.65              61.35                     33.35                  NaN          NaN           NaN      NaN
+                 MLP (BioBERT features)     1          69.24          NaN   67.05    71.28                             84.53             77.79                           69.57                  54.46                       30.85              51.72                     28.00                 1.21        -0.92          3.33     0.24
+     Improved GAT (word features, skip)     5          69.21         0.92   67.10    71.94                             84.14             76.45                           72.13                  56.11                       32.69              57.95                     33.60                 0.87        -0.87          2.79     0.36
+   GraphSAGE (BioBERT similarity graph)     5          67.75         0.78   65.15    69.64                             83.51             78.08                           67.74                  55.64                       25.50              50.46                     24.98                 2.98         0.58          5.21     0.01
+ Logistic regression (BioBERT features)     1          67.62          NaN   65.49    69.75                             85.23             75.26                           68.64                  54.51                       32.96              51.06                     28.00                 2.83         0.96          4.66     0.00
+Original GAT (BioBERT similarity graph)     5          67.14         0.93   64.43    69.04                             83.31             78.75                           62.23                  52.31                       30.86              40.61                     23.29                 3.64         1.49          5.74     0.00
+                k-NN (BioBERT features)     1          66.01          NaN   63.62    68.12                             83.76             77.17                           62.74                  44.84                       30.27              47.20                     22.97                 4.44         1.71          6.96     0.00
+            Gene + condition names only     1          62.78          NaN   60.28    65.16                             86.42             76.01                           70.46                  54.14                       34.98              52.30                     25.00                 7.66         5.53          9.79     0.00
+     Predict all therapies (prevalence)     1          42.98          NaN   41.11    44.79                             83.19             76.96                           62.04                  40.99                       27.52              25.08                     19.98                27.47        25.12         29.76     0.00
+
+HPO-GAT overall (median seed): {"Micro_P": 62.3, "Micro_R": 81.04, "Micro_F1": 70.45, "Disease_weighted_Micro_F1": 68.97}
+
+HPO-GAT per therapy (median seed)
+                      Therapy  Support  Precision  Recall    F1  PR_AUC  ROC_AUC  Positive_predictions
+      Auditory Rehabilitation      138      25.28   65.22 36.44   33.20    72.26                   356
+           Behavioral Therapy      223      51.46   71.30 59.77   64.41    82.18                   309
+Cognitive Stimulation Therapy      616      79.97   93.99 86.42   91.43    81.65                   724
+ Daily Living Skills Training        1       0.00    0.00  0.00    1.61    92.94                     0
+  Neurological Rehabilitation      389      68.76   81.49 74.59   79.24    82.96                   461
+                Physiotherapy      541      69.37   87.06 77.21   82.23    73.20                   679
+  Sensory Integration Therapy        3       2.08   33.33  3.92    9.21    85.27                    48
+               Speech Therapy      124      64.00   64.52 64.26   58.35    86.57                   125
+        Visual Rehabilitation       96      42.86   31.25 36.14   38.92    73.86                    70
+
+EXPLANATIONS
+Test case 6: Complex cortical dysplasia with other brain malformations 7 (gene TUBB2B)
+  True = predicted therapies: ['Cognitive Stimulation Therapy', 'Neurological Rehabilitation', 'Physiotherapy']
+  Most-attended HPO concepts: Unilateral polymicrogyria (0.41); Frontoparietal cortical dysplasia (0.09); Drooling (0.09); Infantile spasms (0.05); Limited extraocular movements (0.04); Hypoplasia of the brainstem (0.04)
+Test case 8: Dihydropyrimidine dehydrogenase deficiency (gene DPYD)
+  True = predicted therapies: ['Behavioral Therapy', 'Cognitive Stimulation Therapy', 'Neurological Rehabilitation', 'Physiotherapy']
+  Most-attended HPO concepts: Elevated urinary dihydrothymine level (0.16); Uraciluria (0.15); Hypertonia (0.12); Reduced dihydropyrimidine dehydrogenase level (0.11); Microphthalmia (0.10); Autism (0.07)
+Test case 13: RFT1-congenital disorder of glycosylation (gene RFT1)
+  True = predicted therapies: ['Cognitive Stimulation Therapy', 'Neurological Rehabilitation', 'Physiotherapy']
+  Most-attended HPO concepts: Abnormality of the coagulation cascade (0.42); Hyperreflexia (0.06); Severe intellectual disability (0.05); Spasticity (0.05); Adducted thumb (0.04); Pes valgus (0.04)

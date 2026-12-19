@@ -1,0 +1,22 @@
+VALIDATION SEARCH (seed 42)
+                 Features                    Graph  Skip  Validation_Micro_F1
+BioBERT+scores (original) BioBERT graph (original) False                66.52
+BioBERT+scores (original) BioBERT graph (original)  True                71.70
+         TFIDF-SVD+scores             TF-IDF graph False                66.07
+         TFIDF-SVD+scores             TF-IDF graph  True                74.13
+ TFIDF-SVD+BioBERT+scores             TF-IDF graph  True                73.93
+         TFIDF-SVD+scores BioBERT graph (original)  True                73.70
+
+SELECTED: TFIDF-SVD+scores | TF-IDF graph | skip=True
+Selected GAT test Micro-F1 over 5 seeds: 69.21 ± 0.92%
+MLP on the same features:            71.00 ± 0.75%
+
+Per-therapy F1 (mean over seeds)
+                                  GAT_selected  MLP_same_features
+F1_Cognitive Stimulation Therapy         84.14              84.67
+F1_Physiotherapy                         76.45              76.87
+F1_Neurological Rehabilitation           72.13              71.65
+F1_Behavioral Therapy                    56.11              58.98
+F1_Auditory Rehabilitation               32.69              37.48
+F1_Speech Therapy                        57.95              58.20
+F1_Visual Rehabilitation                 33.60              34.17

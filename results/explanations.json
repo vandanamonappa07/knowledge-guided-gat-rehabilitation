@@ -1,0 +1,2162 @@
+{
+ "model": "HPO-GAT (seed 42)",
+ "test_micro_f1": 70.79,
+ "hpo_release": "2026-12-09",
+ "cases": [
+  {
+   "index": 6,
+   "gene": "TUBB2B",
+   "condition": "Complex cortical dysplasia with other brain malformations 7",
+   "condition_in_training": false,
+   "gene_in_training": false,
+   "terms": [
+    "Abnormality of the eye",
+    "Agenesis of corpus callosum",
+    "Cerebellar hypoplasia",
+    "Cerebellar vermis hypoplasia",
+    "Congenital fibrosis of extraocular muscles",
+    "Drooling",
+    "Frontoparietal cortical dysplasia",
+    "Generalized-onset seizure",
+    "Hemiparesis",
+    "Hypoplasia of the brainstem",
+    "Hypoplasia of the corpus callosum",
+    "Infantile spasms",
+    "Limited extraocular movements",
+    "Lissencephaly",
+    "Microcephaly",
+    "Pachygyria",
+    "Partial agenesis of the corpus callosum",
+    "Polymicrogyria",
+    "Specific learning disability",
+    "Tetraparesis",
+    "Unilateral polymicrogyria"
+   ],
+   "hidden_rule_terms": [
+    "global developmental delay",
+    "intellectual disability",
+    "motor delay",
+    "seizure"
+   ],
+   "rule_labels": [
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.001,
+    "Behavioral Therapy": 0.116,
+    "Cognitive Stimulation Therapy": 0.898,
+    "Daily Living Skills Training": 0.001,
+    "Neurological Rehabilitation": 0.844,
+    "Physiotherapy": 0.416,
+    "Sensory Integration Therapy": 0.0,
+    "Speech Therapy": 0.011,
+    "Visual Rehabilitation": 0.002
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0012469",
+     "name": "Infantile spasms",
+     "attention": 0.067,
+     "path": [
+      "Motor seizure",
+      "Abnormal nervous system physiology",
+      "Abnormality of the nervous system"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.0,
+      "Behavioral Therapy": 0.032,
+      "Cognitive Stimulation Therapy": -0.002,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.092,
+      "Physiotherapy": 0.004,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": 0.001,
+      "Visual Rehabilitation": -0.0
+     },
+     "effect": 0.092
+    },
+    {
+     "id": "HP:0001328",
+     "name": "Specific learning disability",
+     "attention": 0.01,
+     "path": [
+      "Neurodevelopmental abnormality",
+      "Abnormal nervous system physiology",
+      "Abnormality of the nervous system"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.0,
+      "Behavioral Therapy": 0.078,
+      "Cognitive Stimulation Therapy": -0.006,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.084,
+      "Physiotherapy": -0.007,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": -0.005,
+      "Visual Rehabilitation": 0.001
+     },
+     "effect": 0.084
+    },
+    {
+     "id": "HP:0001320",
+     "name": "Cerebellar vermis hypoplasia",
+     "attention": 0.047,
+     "path": [
+      "Cerebellar hypoplasia",
+      "Aplasia/Hypoplasia of the cerebellum",
+      "Abnormal cerebellum morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.0,
+      "Behavioral Therapy": 0.034,
+      "Cognitive Stimulation Therapy": 0.034,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.06,
+      "Physiotherapy": 0.049,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": -0.008,
+      "Visual Rehabilitation": 0.001
+     },
+     "effect": 0.06
+    },
+    {
+     "id": "HP:0002307",
+     "name": "Drooling",
+     "attention": 0.087,
+     "path": [
+      "Abnormality of salivation",
+      "Abnormal oral physiology",
+      "Abnormality of the mouth"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.0,
+      "Behavioral Therapy": 0.037,
+      "Cognitive Stimulation Therapy": 0.021,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.023,
+      "Physiotherapy": 0.057,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": 0.004,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.057
+    },
+    {
+     "id": "HP:0001269",
+     "name": "Hemiparesis",
+     "attention": 0.02,
+     "path": [
+      "Hemiplegia/hemiparesis",
+      "Weakness due to upper motor neuron dysfunction",
+      "Upper motor neuron dysfunction"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.0,
+      "Behavioral Therapy": 0.028,
+      "Cognitive Stimulation Therapy": 0.006,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.039,
+      "Physiotherapy": -0.061,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": 0.002,
+      "Visual Rehabilitation": 0.001
+     },
+     "effect": 0.039
+    },
+    {
+     "id": "HP:0001274",
+     "name": "Agenesis of corpus callosum",
+     "attention": 0.019,
+     "path": [
+      "Aplasia/Hypoplasia of the corpus callosum",
+      "Aplasia/Hypoplasia of the cerebrum",
+      "Abnormal cerebral morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.001,
+      "Behavioral Therapy": 0.022,
+      "Cognitive Stimulation Therapy": 0.037,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": -0.006,
+      "Physiotherapy": -0.05,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": -0.003,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.037
+    },
+    {
+     "id": "HP:0001339",
+     "name": "Lissencephaly",
+     "attention": 0.027,
+     "path": [
+      "Abnormal cortical gyration",
+      "Abnormality of neuronal migration",
+      "Morphological central nervous system abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.0,
+      "Behavioral Therapy": 0.009,
+      "Cognitive Stimulation Therapy": 0.009,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.033,
+      "Physiotherapy": 0.009,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": 0.001,
+      "Visual Rehabilitation": -0.0
+     },
+     "effect": 0.033
+    },
+    {
+     "id": "HP:0001321",
+     "name": "Cerebellar hypoplasia",
+     "attention": 0.037,
+     "path": [
+      "Aplasia/Hypoplasia of the cerebellum",
+      "Abnormal cerebellum morphology",
+      "Abnormal metencephalon morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.0,
+      "Behavioral Therapy": -0.09,
+      "Cognitive Stimulation Therapy": 0.0,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.032,
+      "Physiotherapy": 0.031,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": -0.003,
+      "Visual Rehabilitation": -0.0
+     },
+     "effect": 0.032
+    }
+   ]
+  },
+  {
+   "index": 316,
+   "gene": "SPTBN1",
+   "condition": "Developmental delay, impaired speech, and behavioral abnormalities",
+   "condition_in_training": false,
+   "gene_in_training": false,
+   "terms": [
+    "Abdominal pain",
+    "Abnormal abdomen morphology",
+    "Abnormal curvature of the vertebral column",
+    "Abnormal facial shape",
+    "Abnormal placenta morphology",
+    "Abnormal skin pigmentation",
+    "Abnormal speech pattern",
+    "Abnormality of head or neck",
+    "Abnormality of movement",
+    "Abnormality of the cardiovascular system",
+    "Abnormality of the eye",
+    "Abnormality of the integument",
+    "Abnormality of the nervous system",
+    "Abnormality of the skeletal system",
+    "Absent speech",
+    "Agitation",
+    "Allergy",
+    "Ankyloglossia",
+    "Anteverted nares",
+    "Anxiety",
+    "Aortic aneurysm",
+    "Aortic regurgitation",
+    "Autism",
+    "Back pain",
+    "Bicuspid aortic valve",
+    "Bifid scrotum",
+    "Bilateral sensorineural hearing impairment",
+    "Bitemporal hollowing",
+    "Breast mass",
+    "Brisk reflexes",
+    "Broad eyebrow",
+    "Broad forehead",
+    "Broad philtrum",
+    "Broad-based gait",
+    "Bruxism",
+    "Bulbous nose",
+    "Bursitis",
+    "Cataract",
+    "Cerebral palsy",
+    "Chorioretinal coloboma",
+    "Clonic seizure",
+    "Clonus",
+    "Coarse facial features",
+    "Coloboma",
+    "Congestive heart failure",
+    "Constipation",
+    "Cupped ear",
+    "Decreased CSF 5-methyltetrahydrofolate concentration",
+    "Decreased body weight",
+    "Deeply set eye",
+    "Delayed fine motor development",
+    "Delayed myelination",
+    "Delayed puberty",
+    "Delayed speech and language development",
+    "Depressed nasal tip",
+    "Depression",
+    "Developmental regression",
+    "Dilatation of the cerebral artery",
+    "Diminished ability to concentrate",
+    "Dolichocephaly",
+    "Drooling",
+    "Dyslexia",
+    "Dystonia",
+    "EEG abnormality",
+    "Echolalia",
+    "Elevated circulating hepatic transaminase concentration",
+    "Emotional lability",
+    "Failure to thrive",
+    "Falls",
+    "Fatigue",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Feeding difficulties",
+    "Fever",
+    "Focal-onset seizure",
+    "Food allergy",
+    "Full cheeks",
+    "Genu valgum",
+    "Gynecomastia",
+    "Head titubation",
+    "Heart murmur",
+    "Hematuria",
+    "Hepatic steatosis",
+    "High forehead",
+    "High palate",
+    "High, narrow palate",
+    "Hoarse voice",
+    "Hydrocephalus",
+    "Hyperbilirubinemia",
+    "Hypertelorism",
+    "Hypertonia",
+    "Hypopigmentation of the skin",
+    "Hypospadias",
+    "Hypsarrhythmia",
+    "Infantile spasms",
+    "Intention tremor",
+    "Fetal growth restriction",
+    "Iris coloboma",
+    "Isometric tremor",
+    "Jaundice",
+    "Joint hypermobility",
+    "Juvenile cataract",
+    "Kyphosis",
+    "Large fontanelles",
+    "Laryngeal cleft",
+    "Leukodystrophy",
+    "Long palpebral fissure",
+    "Macrocephaly",
+    "Melanocytic nevus",
+    "Microcephaly",
+    "Micropenis",
+    "Multifocal epileptiform discharges",
+    "Narrow forehead",
+    "Neurodegeneration",
+    "Neurofibroma",
+    "Nevus",
+    "Nocturnal seizures",
+    "Nuchal cord",
+    "Obesity",
+    "Osteomyelitis",
+    "Otitis media",
+    "Oval face",
+    "Overweight",
+    "Palpebral edema",
+    "Peripheral demyelination",
+    "Persistent head lag",
+    "Plagiocephaly",
+    "Pointed chin",
+    "Polyneuropathy",
+    "Poor suck",
+    "Progressive spastic quadriplegia",
+    "Prominent glabella",
+    "Proptosis",
+    "Protruding ear",
+    "Recurrent ear infections",
+    "Recurrent fever",
+    "Recurrent infections",
+    "Reduced eye contact",
+    "Scoliosis",
+    "Short attention span",
+    "Short nose",
+    "Short philtrum",
+    "Short uvula",
+    "Single transverse palmar crease",
+    "Sleep disturbance",
+    "Smooth philtrum",
+    "Spastic diplegia",
+    "Spastic tetraplegia",
+    "Spasticity",
+    "Strabismus",
+    "Suicidal ideation",
+    "Synophrys",
+    "Talipes equinovarus",
+    "Tapered distal phalanges of finger",
+    "Thick eyebrow",
+    "Thick vermilion border",
+    "Thin upper lip vermilion",
+    "Tics",
+    "Tip-toe gait",
+    "Torticollis",
+    "Upslanted palpebral fissure",
+    "Ventricular septal defect",
+    "Ventriculomegaly",
+    "Visual loss",
+    "Vomiting",
+    "Wide nasal bridge"
+   ],
+   "hidden_rule_terms": [
+    "aggressive behavior",
+    "ataxia",
+    "attention deficit hyperactivity disorder",
+    "atypical behavior",
+    "autistic behavior",
+    "cognitive impairment",
+    "compulsive behaviors",
+    "global developmental delay",
+    "hearing impairment",
+    "hyperactivity",
+    "hypotonia",
+    "impulsivity",
+    "intellectual disability",
+    "irritability",
+    "motor delay",
+    "motor stereotypy",
+    "reduced social responsiveness",
+    "repetitive compulsive behavior",
+    "restrictive behavior",
+    "seizure",
+    "violent behavior"
+   ],
+   "rule_labels": [
+    "Auditory Rehabilitation",
+    "Behavioral Therapy",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.793,
+    "Behavioral Therapy": 0.995,
+    "Cognitive Stimulation Therapy": 0.971,
+    "Daily Living Skills Training": 0.029,
+    "Neurological Rehabilitation": 0.979,
+    "Physiotherapy": 0.959,
+    "Sensory Integration Therapy": 0.045,
+    "Speech Therapy": 0.211,
+    "Visual Rehabilitation": 0.797
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Auditory Rehabilitation",
+    "Behavioral Therapy",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0000954",
+     "name": "Single transverse palmar crease",
+     "attention": 0.002,
+     "path": [
+      "Abnormal palmar crease morphology",
+      "Abnormal palmar dermatoglyphics",
+      "Abnormal dermatoglyphics"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.128,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.005,
+      "Daily Living Skills Training": 0.002,
+      "Neurological Rehabilitation": 0.003,
+      "Physiotherapy": -0.006,
+      "Sensory Integration Therapy": 0.006,
+      "Speech Therapy": -0.007,
+      "Visual Rehabilitation": 0.177
+     },
+     "effect": 0.128
+    },
+    {
+     "id": "HP:0001629",
+     "name": "Ventricular septal defect",
+     "attention": 0.001,
+     "path": [
+      "Abnormal ventricular septum morphology",
+      "Abnormal cardiac septum morphology",
+      "Abnormal heart morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.125,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.003,
+      "Daily Living Skills Training": -0.001,
+      "Neurological Rehabilitation": 0.002,
+      "Physiotherapy": 0.004,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": -0.052,
+      "Visual Rehabilitation": -0.004
+     },
+     "effect": 0.125
+    },
+    {
+     "id": "HP:0000280",
+     "name": "Coarse facial features",
+     "attention": 0.001,
+     "path": [
+      "Abnormal facial shape",
+      "Abnormality of the face",
+      "Abnormality of the head"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.124,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": 0.004,
+      "Daily Living Skills Training": 0.003,
+      "Neurological Rehabilitation": 0.004,
+      "Physiotherapy": -0.002,
+      "Sensory Integration Therapy": 0.005,
+      "Speech Therapy": -0.019,
+      "Visual Rehabilitation": 0.065
+     },
+     "effect": 0.124
+    },
+    {
+     "id": "HP:0002167",
+     "name": "Abnormal speech pattern",
+     "attention": 0.012,
+     "path": [
+      "Abnormal language feature",
+      "Abnormal communication",
+      "Abnormal cognitive process"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.118,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.001,
+      "Daily Living Skills Training": 0.002,
+      "Neurological Rehabilitation": 0.003,
+      "Physiotherapy": 0.001,
+      "Sensory Integration Therapy": 0.002,
+      "Speech Therapy": -0.007,
+      "Visual Rehabilitation": 0.024
+     },
+     "effect": 0.118
+    },
+    {
+     "id": "HP:0002373",
+     "name": "Febrile seizure (within the age range of 3 months to 6 years)",
+     "attention": 0.002,
+     "path": [
+      "Seizure precipitated by febrile infection",
+      "Infection-related seizure",
+      "Abnormal nervous system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.112,
+      "Behavioral Therapy": -0.001,
+      "Cognitive Stimulation Therapy": -0.005,
+      "Daily Living Skills Training": 0.003,
+      "Neurological Rehabilitation": 0.001,
+      "Physiotherapy": 0.001,
+      "Sensory Integration Therapy": 0.01,
+      "Speech Therapy": -0.004,
+      "Visual Rehabilitation": 0.067
+     },
+     "effect": 0.112
+    },
+    {
+     "id": "HP:0410018",
+     "name": "Recurrent ear infections",
+     "attention": 0.006,
+     "path": [
+      "Recurrent infections",
+      "Unusual infection",
+      "Abnormality of immune system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.076,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.002,
+      "Daily Living Skills Training": 0.002,
+      "Neurological Rehabilitation": -0.0,
+      "Physiotherapy": 0.001,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": -0.012,
+      "Visual Rehabilitation": 0.052
+     },
+     "effect": 0.076
+    },
+    {
+     "id": "HP:0100767",
+     "name": "Abnormal placenta morphology",
+     "attention": 0.164,
+     "path": [
+      "Abnormalities of placenta or umbilical cord",
+      "Abnormality of prenatal development or birth",
+      "Phenotypic abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.075,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": -0.006,
+      "Daily Living Skills Training": 0.003,
+      "Neurological Rehabilitation": -0.002,
+      "Physiotherapy": -0.009,
+      "Sensory Integration Therapy": 0.008,
+      "Speech Therapy": -0.022,
+      "Visual Rehabilitation": 0.079
+     },
+     "effect": 0.075
+    },
+    {
+     "id": "HP:0000431",
+     "name": "Wide nasal bridge",
+     "attention": 0.002,
+     "path": [
+      "Abnormal nasal bridge morphology",
+      "Abnormal nasal morphology",
+      "Abnormality of the nose"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.068,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": 0.002,
+      "Daily Living Skills Training": 0.003,
+      "Neurological Rehabilitation": 0.001,
+      "Physiotherapy": -0.001,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": -0.015,
+      "Visual Rehabilitation": 0.013
+     },
+     "effect": 0.068
+    }
+   ]
+  },
+  {
+   "index": 731,
+   "gene": "SPOUT1",
+   "condition": "Neurodevelopmental disorder with poor growth, seizures, and brain abnormalities",
+   "condition_in_training": false,
+   "gene_in_training": false,
+   "terms": [
+    "Abnormal visual fixation",
+    "Alternating esotropia",
+    "Anemia",
+    "Ankyloglossia",
+    "Anteverted nares",
+    "Apnea",
+    "Appendicular spasticity",
+    "Aspiration",
+    "Axial hypotonia",
+    "Bilateral single transverse palmar creases",
+    "Bruxism",
+    "Bulbous nose",
+    "Cataract",
+    "Cerebral atrophy",
+    "Cerebral cortical atrophy",
+    "Cerebral palsy",
+    "Cholestasis",
+    "Clinodactyly",
+    "Constipation",
+    "Corpus callosum atrophy",
+    "Cupped ear",
+    "Cyanosis",
+    "Decreased body weight",
+    "Delayed CNS myelination",
+    "Diabetes mellitus",
+    "Dolichocephaly",
+    "Dysgyria",
+    "Edema",
+    "Encephalomalacia",
+    "Encephalopathy",
+    "Enterocolitis",
+    "Extra-axial cerebrospinal fluid accumulation",
+    "Failure to thrive",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Feeding difficulties",
+    "Focal-onset seizure",
+    "Frontal bossing",
+    "Gastroesophageal reflux",
+    "Gastrostomy tube feeding in infancy",
+    "Generalized non-motor (absence) seizure",
+    "Generalized-onset seizure",
+    "Global brain atrophy",
+    "Hemangioma",
+    "Hematemesis",
+    "High forehead",
+    "High, narrow palate",
+    "Hydrocephalus",
+    "Hypermetropia",
+    "Hypertonia",
+    "Hypsarrhythmia",
+    "Infantile spasms",
+    "Interictal EEG abnormality",
+    "Leukocoria",
+    "Long philtrum",
+    "Low-set ears",
+    "Melena",
+    "Microcephaly",
+    "Micrognathia",
+    "Microphthalmia",
+    "Multifocal seizures",
+    "Nephrocalcinosis",
+    "Nystagmus",
+    "Optic disc pallor",
+    "Pancreatic hypoplasia",
+    "Pancytopenia",
+    "Periventricular leukomalacia",
+    "Pointed chin",
+    "Poor head control",
+    "Reduced cerebral white matter volume",
+    "Reduced visual acuity",
+    "Relative macrocephaly",
+    "Respiratory distress",
+    "Scaphocephaly",
+    "Scoliosis",
+    "Shock",
+    "Short philtrum",
+    "Short stature",
+    "Spastic tetraplegia",
+    "Spasticity",
+    "Stroke",
+    "Subdural hemorrhage",
+    "Tented upper lip vermilion",
+    "Thin corpus callosum",
+    "Thrombocytopenia",
+    "Triangular face",
+    "Upslanted palpebral fissure",
+    "Ventriculomegaly",
+    "Vomiting",
+    "Wide nasal bridge"
+   ],
+   "hidden_rule_terms": [
+    "epileptic spasm",
+    "global developmental delay",
+    "hypotonia",
+    "intellectual disability",
+    "irritability",
+    "seizure",
+    "tonic seizure"
+   ],
+   "rule_labels": [
+    "Behavioral Therapy",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.126,
+    "Behavioral Therapy": 0.807,
+    "Cognitive Stimulation Therapy": 0.966,
+    "Daily Living Skills Training": 0.007,
+    "Neurological Rehabilitation": 0.993,
+    "Physiotherapy": 0.469,
+    "Sensory Integration Therapy": 0.007,
+    "Speech Therapy": 0.034,
+    "Visual Rehabilitation": 0.785
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Behavioral Therapy",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0002373",
+     "name": "Febrile seizure (within the age range of 3 months to 6 years)",
+     "attention": 0.004,
+     "path": [
+      "Seizure precipitated by febrile infection",
+      "Infection-related seizure",
+      "Abnormal nervous system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.406,
+      "Behavioral Therapy": 0.16,
+      "Cognitive Stimulation Therapy": 0.015,
+      "Daily Living Skills Training": 0.003,
+      "Neurological Rehabilitation": 0.004,
+      "Physiotherapy": 0.214,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": 0.032,
+      "Visual Rehabilitation": -0.033
+     },
+     "effect": 0.214
+    },
+    {
+     "id": "HP:0011968",
+     "name": "Feeding difficulties",
+     "attention": 0.004,
+     "path": [
+      "Abdominal symptom",
+      "Abnormality of digestive system physiology",
+      "Abnormality of the digestive system"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.041,
+      "Behavioral Therapy": 0.1,
+      "Cognitive Stimulation Therapy": -0.001,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.0,
+      "Physiotherapy": 0.005,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": -0.012,
+      "Visual Rehabilitation": 0.125
+     },
+     "effect": 0.1
+    },
+    {
+     "id": "HP:0001508",
+     "name": "Failure to thrive",
+     "attention": 0.002,
+     "path": [
+      "Decreased body weight",
+      "Abnormality of body weight",
+      "Growth abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.042,
+      "Behavioral Therapy": -0.034,
+      "Cognitive Stimulation Therapy": -0.0,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": -0.001,
+      "Physiotherapy": 0.099,
+      "Sensory Integration Therapy": -0.001,
+      "Speech Therapy": -0.005,
+      "Visual Rehabilitation": -0.022
+     },
+     "effect": 0.099
+    },
+    {
+     "id": "HP:0007598",
+     "name": "Bilateral single transverse palmar creases",
+     "attention": 0.009,
+     "path": [
+      "Single transverse palmar crease",
+      "Abnormal palmar crease morphology",
+      "Abnormal palmar dermatoglyphics"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.083,
+      "Behavioral Therapy": 0.007,
+      "Cognitive Stimulation Therapy": -0.007,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.0,
+      "Physiotherapy": 0.098,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": 0.001,
+      "Visual Rehabilitation": 0.256
+     },
+     "effect": 0.098
+    },
+    {
+     "id": "HP:0000414",
+     "name": "Bulbous nose",
+     "attention": 0.005,
+     "path": [
+      "Abnormal nasal tip morphology",
+      "Abnormal external nose morphology",
+      "Abnormal nasal morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.019,
+      "Behavioral Therapy": 0.021,
+      "Cognitive Stimulation Therapy": 0.005,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.001,
+      "Physiotherapy": 0.082,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": 0.01,
+      "Visual Rehabilitation": 0.016
+     },
+     "effect": 0.082
+    },
+    {
+     "id": "HP:0011471",
+     "name": "Gastrostomy tube feeding in infancy",
+     "attention": 0.008,
+     "path": [
+      "Feeding difficulties in infancy",
+      "Feeding difficulties",
+      "Abdominal symptom"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.064,
+      "Behavioral Therapy": -0.058,
+      "Cognitive Stimulation Therapy": -0.005,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.001,
+      "Physiotherapy": 0.076,
+      "Sensory Integration Therapy": -0.001,
+      "Speech Therapy": -0.016,
+      "Visual Rehabilitation": -0.007
+     },
+     "effect": 0.076
+    },
+    {
+     "id": "HP:0002020",
+     "name": "Gastroesophageal reflux",
+     "attention": 0.006,
+     "path": [
+      "Abnormal esophagus physiology",
+      "Functional abnormality of the gastrointestinal tract",
+      "Abnormality of the gastrointestinal tract"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.028,
+      "Behavioral Therapy": 0.074,
+      "Cognitive Stimulation Therapy": 0.002,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.0,
+      "Physiotherapy": -0.033,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": -0.009,
+      "Visual Rehabilitation": 0.071
+     },
+     "effect": 0.074
+    },
+    {
+     "id": "HP:0002121",
+     "name": "Generalized non-motor (absence) seizure",
+     "attention": 0.005,
+     "path": [
+      "Generalized-onset seizure",
+      "Abnormal nervous system physiology",
+      "Abnormality of the nervous system"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.017,
+      "Behavioral Therapy": 0.05,
+      "Cognitive Stimulation Therapy": 0.006,
+      "Daily Living Skills Training": 0.001,
+      "Neurological Rehabilitation": -0.001,
+      "Physiotherapy": 0.07,
+      "Sensory Integration Therapy": 0.002,
+      "Speech Therapy": 0.019,
+      "Visual Rehabilitation": -0.109
+     },
+     "effect": 0.07
+    }
+   ]
+  },
+  {
+   "index": 233,
+   "gene": "SMAD4",
+   "condition": "Myhre syndrome",
+   "condition_in_training": false,
+   "gene_in_training": true,
+   "terms": [
+    "2-3 toe syndactyly",
+    "Abnormality of the voice",
+    "Aortic valve stenosis",
+    "Atrial septal defect",
+    "Autism",
+    "Birth length less than 3rd percentile",
+    "Blepharophimosis",
+    "Brachydactyly",
+    "Broad ribs",
+    "Camptodactyly",
+    "Cataract",
+    "Cleft lip",
+    "Cleft palate",
+    "Clinodactyly of the 5th finger",
+    "Coarctation of aorta",
+    "Cone-shaped epiphysis",
+    "Cryptorchidism",
+    "Deeply set eye",
+    "Delayed skeletal maturation",
+    "Duodenal stenosis",
+    "Enlarged vertebral pedicles",
+    "Fine hair",
+    "Generalized muscle hypertrophy",
+    "Highly arched eyebrow",
+    "Hypermetropia",
+    "Hypertelorism",
+    "Hypertension",
+    "Hypertonia",
+    "Hypoplasia of the maxilla",
+    "Hypoplastic iliac wing",
+    "Fetal growth restriction",
+    "Joint stiffness",
+    "Keratosis pilaris",
+    "Kyphosis",
+    "Laryngotracheal stenosis",
+    "Limitation of joint mobility",
+    "Long eyelashes",
+    "Low-set ears",
+    "Lumbar hyperlordosis",
+    "Macrocephaly",
+    "Malar flattening",
+    "Mandibular prognathia",
+    "Microcephaly",
+    "Microphthalmia",
+    "Microtia",
+    "Midface retrusion",
+    "Narrow mouth",
+    "Narrow palpebral fissure",
+    "Obesity",
+    "Overlapping toe",
+    "Patent ductus arteriosus",
+    "Pericardial effusion",
+    "Platyspondyly",
+    "Prominent nasal bridge",
+    "Psychosis",
+    "Pulmonic stenosis",
+    "Radial deviation of finger",
+    "Respiratory failure",
+    "Respiratory insufficiency",
+    "Sacral dimple",
+    "Short finger",
+    "Short foot",
+    "Short long bone",
+    "Short neck",
+    "Short palm",
+    "Short philtrum",
+    "Short stature",
+    "Short toe",
+    "Skeletal muscle hypertrophy",
+    "Small earlobe",
+    "Small for gestational age",
+    "Sparse hair",
+    "Speech articulation difficulties",
+    "Stiff skin",
+    "Strabismus",
+    "Thick eyebrow",
+    "Thickened calvaria",
+    "Thickened skin",
+    "Thin upper lip vermilion",
+    "Velopharyngeal insufficiency",
+    "Ventricular septal defect",
+    "Vertebral fusion"
+   ],
+   "hidden_rule_terms": [
+    "ataxia",
+    "global developmental delay",
+    "hearing impairment",
+    "hyperactivity",
+    "intellectual disability",
+    "seizure"
+   ],
+   "rule_labels": [
+    "Auditory Rehabilitation",
+    "Behavioral Therapy",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.404,
+    "Behavioral Therapy": 0.703,
+    "Cognitive Stimulation Therapy": 0.976,
+    "Daily Living Skills Training": 0.003,
+    "Neurological Rehabilitation": 0.286,
+    "Physiotherapy": 0.773,
+    "Sensory Integration Therapy": 0.002,
+    "Speech Therapy": 0.001,
+    "Visual Rehabilitation": 0.0
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Auditory Rehabilitation",
+    "Behavioral Therapy",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0003561",
+     "name": "Birth length less than 3rd percentile",
+     "attention": 0.009,
+     "path": [
+      "Short stature",
+      "Abnormality of body height",
+      "Growth abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.21,
+      "Behavioral Therapy": -0.099,
+      "Cognitive Stimulation Therapy": -0.008,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": -0.141,
+      "Physiotherapy": -0.092,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": -0.001,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.21
+    },
+    {
+     "id": "HP:0000426",
+     "name": "Prominent nasal bridge",
+     "attention": 0.005,
+     "path": [
+      "Abnormal nasal bridge morphology",
+      "Abnormal nasal morphology",
+      "Abnormality of the nose"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.145,
+      "Behavioral Therapy": -0.016,
+      "Cognitive Stimulation Therapy": 0.003,
+      "Daily Living Skills Training": 0.001,
+      "Neurological Rehabilitation": -0.012,
+      "Physiotherapy": 0.011,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.145
+    },
+    {
+     "id": "HP:0001643",
+     "name": "Patent ductus arteriosus",
+     "attention": 0.003,
+     "path": [
+      "Congenital malformation of the great arteries",
+      "Abnormal morphology of the great vessels",
+      "Abnormal blood vessel morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.138,
+      "Behavioral Therapy": -0.003,
+      "Cognitive Stimulation Therapy": -0.002,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.041,
+      "Physiotherapy": 0.018,
+      "Sensory Integration Therapy": -0.0,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.138
+    },
+    {
+     "id": "HP:0008551",
+     "name": "Microtia",
+     "attention": 0.004,
+     "path": [
+      "Aplasia/Hypoplasia of the external ear",
+      "Abnormal pinna morphology",
+      "Abnormality of the outer ear"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.133,
+      "Behavioral Therapy": -0.002,
+      "Cognitive Stimulation Therapy": 0.0,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": -0.007,
+      "Physiotherapy": -0.009,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.133
+    },
+    {
+     "id": "HP:0000960",
+     "name": "Sacral dimple",
+     "attention": 0.004,
+     "path": [
+      "Sacrococcygeal pilonidal abnormality",
+      "Abnormal sacrum morphology",
+      "Abnormality of the vertebral column"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.133,
+      "Behavioral Therapy": 0.075,
+      "Cognitive Stimulation Therapy": -0.001,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.05,
+      "Physiotherapy": 0.029,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.133
+    },
+    {
+     "id": "HP:0004279",
+     "name": "Short palm",
+     "attention": 0.003,
+     "path": [
+      "Aplasia/hypoplasia involving bones of the hand",
+      "Abnormal hand morphology",
+      "Abnormality of the hand"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.133,
+      "Behavioral Therapy": 0.056,
+      "Cognitive Stimulation Therapy": 0.003,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.015,
+      "Physiotherapy": 0.032,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.133
+    },
+    {
+     "id": "HP:0000303",
+     "name": "Mandibular prognathia",
+     "attention": 0.003,
+     "path": [
+      "Abnormal mandible morphology",
+      "Abnormal jaw morphology",
+      "Abnormal facial skeleton morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.071,
+      "Behavioral Therapy": 0.132,
+      "Cognitive Stimulation Therapy": 0.004,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.082,
+      "Physiotherapy": 0.079,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.132
+    },
+    {
+     "id": "HP:0002684",
+     "name": "Thickened calvaria",
+     "attention": 0.005,
+     "path": [
+      "Abnormal calvaria morphology",
+      "Abnormal skull morphology",
+      "Abnormality of the head"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.12,
+      "Behavioral Therapy": -0.003,
+      "Cognitive Stimulation Therapy": -0.002,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.034,
+      "Physiotherapy": 0.028,
+      "Sensory Integration Therapy": 0.0,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.0
+     },
+     "effect": 0.12
+    }
+   ]
+  },
+  {
+   "index": 195,
+   "gene": "PEX2",
+   "condition": "Peroxisome biogenesis disorder 5A (Zellweger)",
+   "condition_in_training": false,
+   "gene_in_training": true,
+   "terms": [
+    "Abnormal helix morphology",
+    "Agenesis of corpus callosum",
+    "Aortic regurgitation",
+    "Areflexia",
+    "Athetosis",
+    "Atrial septal defect",
+    "Brushfield spots",
+    "Camptodactyly",
+    "Cataract",
+    "Cerebellar atrophy",
+    "Cerebellar hypoplasia",
+    "Cerebellar vermis atrophy",
+    "Cholestasis",
+    "Cleft palate",
+    "Clitoral hypertrophy",
+    "Colpocephaly",
+    "Conjugated hyperbilirubinemia",
+    "Cryptorchidism",
+    "Cubitus valgus",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating phytanic acid concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Epicanthus",
+    "Epiphyseal stippling",
+    "Failure to thrive",
+    "Feeding difficulties in infancy",
+    "Fetal distress",
+    "Flat face",
+    "Generalized-onset seizure",
+    "Heart murmur",
+    "Hepatomegaly",
+    "Hepatosplenomegaly",
+    "High forehead",
+    "High palate",
+    "Hypertelorism",
+    "Hypoplastic nipples",
+    "Hypospadias",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Increased circulating very long-chain fatty acid concentration",
+    "Intrahepatic biliary dysgenesis",
+    "Fetal growth restriction",
+    "Jaundice",
+    "Large fontanelles",
+    "Lethargy",
+    "Low-set ears",
+    "Metatarsus adductus",
+    "Micrognathia",
+    "Mitral regurgitation",
+    "Opacification of the corneal stroma",
+    "Optic atrophy",
+    "Optic nerve dysplasia",
+    "Pachygyria",
+    "Palpebral edema",
+    "Pendular nystagmus",
+    "Persistent open anterior fontanelle",
+    "Pigmentary retinopathy",
+    "Polycystic kidney dysplasia",
+    "Polymicrogyria",
+    "Poor suck",
+    "Renal cortical microcysts",
+    "Renal cyst",
+    "Rod-cone dystrophy",
+    "Round face",
+    "Sensorineural hearing impairment",
+    "Single transverse palmar crease",
+    "Small for gestational age",
+    "Small nail",
+    "Splenomegaly",
+    "Stippled chondral calcification",
+    "Talipes equinovarus",
+    "Tricuspid regurgitation",
+    "Vegetative state",
+    "Ventricular septal defect",
+    "Wide anterior fontanel"
+   ],
+   "hidden_rule_terms": [
+    "global developmental delay",
+    "hearing impairment",
+    "hypotonia",
+    "intellectual disability",
+    "seizure"
+   ],
+   "rule_labels": [
+    "Auditory Rehabilitation",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.964,
+    "Behavioral Therapy": 0.001,
+    "Cognitive Stimulation Therapy": 0.9,
+    "Daily Living Skills Training": 0.002,
+    "Neurological Rehabilitation": 0.756,
+    "Physiotherapy": 0.971,
+    "Sensory Integration Therapy": 0.012,
+    "Speech Therapy": 0.004,
+    "Visual Rehabilitation": 0.105
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Auditory Rehabilitation",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0008872",
+     "name": "Feeding difficulties in infancy",
+     "attention": 0.006,
+     "path": [
+      "Feeding difficulties",
+      "Abdominal symptom",
+      "Abnormality of digestive system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.001,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.004,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.042,
+      "Physiotherapy": 0.004,
+      "Sensory Integration Therapy": 0.003,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.066
+     },
+     "effect": 0.042
+    },
+    {
+     "id": "HP:0007759",
+     "name": "Opacification of the corneal stroma",
+     "attention": 0.007,
+     "path": [
+      "Corneal opacity",
+      "Abnormal cornea morphology",
+      "Abnormal anterior eye segment morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.014,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": 0.042,
+      "Daily Living Skills Training": -0.001,
+      "Neurological Rehabilitation": -0.022,
+      "Physiotherapy": -0.003,
+      "Sensory Integration Therapy": -0.007,
+      "Speech Therapy": -0.003,
+      "Visual Rehabilitation": -0.066
+     },
+     "effect": 0.042
+    },
+    {
+     "id": "HP:0001508",
+     "name": "Failure to thrive",
+     "attention": 0.006,
+     "path": [
+      "Decreased body weight",
+      "Abnormality of body weight",
+      "Growth abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.011,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.04,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.019,
+      "Physiotherapy": 0.013,
+      "Sensory Integration Therapy": -0.002,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": -0.001
+     },
+     "effect": 0.04
+    },
+    {
+     "id": "HP:0001321",
+     "name": "Cerebellar hypoplasia",
+     "attention": 0.018,
+     "path": [
+      "Aplasia/Hypoplasia of the cerebellum",
+      "Abnormal cerebellum morphology",
+      "Abnormal metencephalon morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.006,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": 0.0,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.038,
+      "Physiotherapy": 0.006,
+      "Sensory Integration Therapy": -0.001,
+      "Speech Therapy": 0.001,
+      "Visual Rehabilitation": 0.016
+     },
+     "effect": 0.038
+    },
+    {
+     "id": "HP:0010655",
+     "name": "Epiphyseal stippling",
+     "attention": 0.022,
+     "path": [
+      "Abnormal epiphysis morphology",
+      "Abnormal long bone morphology",
+      "Abnormal appendicular skeleton morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.01,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.01,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.038,
+      "Physiotherapy": -0.002,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": -0.009
+     },
+     "effect": 0.038
+    },
+    {
+     "id": "HP:0000407",
+     "name": "Sensorineural hearing impairment",
+     "attention": 0.006,
+     "path": [
+      "Hearing abnormality",
+      "Abnormal ear physiology",
+      "Abnormality of the ear"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.004,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.005,
+      "Daily Living Skills Training": 0.001,
+      "Neurological Rehabilitation": 0.038,
+      "Physiotherapy": 0.009,
+      "Sensory Integration Therapy": 0.003,
+      "Speech Therapy": 0.003,
+      "Visual Rehabilitation": 0.055
+     },
+     "effect": 0.038
+    },
+    {
+     "id": "HP:0003155",
+     "name": "Elevated circulating alkaline phosphatase concentration",
+     "attention": 0.017,
+     "path": [
+      "Abnormality of alkaline phosphatase level",
+      "Abnormal circulating enzyme concentration or activity",
+      "Abnormal enzyme concentration or activity"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.033,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.03,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": -0.014,
+      "Physiotherapy": -0.004,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.018
+     },
+     "effect": 0.033
+    },
+    {
+     "id": "HP:0001274",
+     "name": "Agenesis of corpus callosum",
+     "attention": 0.011,
+     "path": [
+      "Aplasia/Hypoplasia of the corpus callosum",
+      "Aplasia/Hypoplasia of the cerebrum",
+      "Abnormal cerebral morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.002,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.013,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.03,
+      "Physiotherapy": -0.001,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": 0.002,
+      "Visual Rehabilitation": 0.033
+     },
+     "effect": 0.03
+    }
+   ]
+  },
+  {
+   "index": 821,
+   "gene": "LINC01978;LINC01979",
+   "condition": "Peroxisome biogenesis disorder 5A (Zellweger);Peroxisome biogenesis disorder 5B",
+   "condition_in_training": true,
+   "gene_in_training": true,
+   "terms": [
+    "Abnormal helix morphology",
+    "Agenesis of corpus callosum",
+    "Aortic regurgitation",
+    "Areflexia",
+    "Athetosis",
+    "Atrial septal defect",
+    "Brushfield spots",
+    "Camptodactyly",
+    "Cataract",
+    "Cerebellar atrophy",
+    "Cerebellar hypoplasia",
+    "Cerebellar vermis atrophy",
+    "Cholestasis",
+    "Cleft palate",
+    "Clitoral hypertrophy",
+    "Colpocephaly",
+    "Conjugated hyperbilirubinemia",
+    "Cryptorchidism",
+    "Cubitus valgus",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating phytanic acid concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Epicanthus",
+    "Epiphyseal stippling",
+    "Failure to thrive",
+    "Feeding difficulties in infancy",
+    "Fetal distress",
+    "Flat face",
+    "Generalized-onset seizure",
+    "Heart murmur",
+    "Hepatomegaly",
+    "Hepatosplenomegaly",
+    "High forehead",
+    "High palate",
+    "Hypertelorism",
+    "Hypoplastic nipples",
+    "Hypospadias",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Increased circulating very long-chain fatty acid concentration",
+    "Intrahepatic biliary dysgenesis",
+    "Fetal growth restriction",
+    "Jaundice",
+    "Large fontanelles",
+    "Lethargy",
+    "Low-set ears",
+    "Metatarsus adductus",
+    "Micrognathia",
+    "Mitral regurgitation",
+    "Opacification of the corneal stroma",
+    "Optic atrophy",
+    "Optic nerve dysplasia",
+    "Pachygyria",
+    "Palpebral edema",
+    "Pendular nystagmus",
+    "Persistent open anterior fontanelle",
+    "Pigmentary retinopathy",
+    "Polycystic kidney dysplasia",
+    "Polymicrogyria",
+    "Poor suck",
+    "Renal cortical microcysts",
+    "Renal cyst",
+    "Rod-cone dystrophy",
+    "Round face",
+    "Sensorineural hearing impairment",
+    "Single transverse palmar crease",
+    "Small for gestational age",
+    "Small nail",
+    "Splenomegaly",
+    "Stippled chondral calcification",
+    "Talipes equinovarus",
+    "Tricuspid regurgitation",
+    "Vegetative state",
+    "Ventricular septal defect",
+    "Wide anterior fontanel"
+   ],
+   "hidden_rule_terms": [
+    "global developmental delay",
+    "hearing impairment",
+    "hypotonia",
+    "intellectual disability",
+    "seizure"
+   ],
+   "rule_labels": [
+    "Auditory Rehabilitation",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.948,
+    "Behavioral Therapy": 0.001,
+    "Cognitive Stimulation Therapy": 0.89,
+    "Daily Living Skills Training": 0.003,
+    "Neurological Rehabilitation": 0.789,
+    "Physiotherapy": 0.969,
+    "Sensory Integration Therapy": 0.013,
+    "Speech Therapy": 0.005,
+    "Visual Rehabilitation": 0.13
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Auditory Rehabilitation",
+    "Cognitive Stimulation Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0007759",
+     "name": "Opacification of the corneal stroma",
+     "attention": 0.007,
+     "path": [
+      "Corneal opacity",
+      "Abnormal cornea morphology",
+      "Abnormal anterior eye segment morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.022,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": 0.048,
+      "Daily Living Skills Training": -0.001,
+      "Neurological Rehabilitation": -0.017,
+      "Physiotherapy": -0.004,
+      "Sensory Integration Therapy": -0.008,
+      "Speech Therapy": -0.003,
+      "Visual Rehabilitation": -0.066
+     },
+     "effect": 0.048
+    },
+    {
+     "id": "HP:0003155",
+     "name": "Elevated circulating alkaline phosphatase concentration",
+     "attention": 0.016,
+     "path": [
+      "Abnormality of alkaline phosphatase level",
+      "Abnormal circulating enzyme concentration or activity",
+      "Abnormal enzyme concentration or activity"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.046,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.032,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": -0.013,
+      "Physiotherapy": -0.004,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.03
+     },
+     "effect": 0.046
+    },
+    {
+     "id": "HP:0001508",
+     "name": "Failure to thrive",
+     "attention": 0.006,
+     "path": [
+      "Decreased body weight",
+      "Abnormality of body weight",
+      "Growth abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.019,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.042,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.021,
+      "Physiotherapy": 0.012,
+      "Sensory Integration Therapy": -0.002,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.004
+     },
+     "effect": 0.042
+    },
+    {
+     "id": "HP:0008872",
+     "name": "Feeding difficulties in infancy",
+     "attention": 0.007,
+     "path": [
+      "Feeding difficulties",
+      "Abdominal symptom",
+      "Abnormality of digestive system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.002,
+      "Behavioral Therapy": 0.001,
+      "Cognitive Stimulation Therapy": -0.006,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.04,
+      "Physiotherapy": 0.003,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.085
+     },
+     "effect": 0.04
+    },
+    {
+     "id": "HP:0010655",
+     "name": "Epiphyseal stippling",
+     "attention": 0.022,
+     "path": [
+      "Abnormal epiphysis morphology",
+      "Abnormal long bone morphology",
+      "Abnormal appendicular skeleton morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.011,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.009,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.037,
+      "Physiotherapy": -0.002,
+      "Sensory Integration Therapy": 0.001,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": -0.013
+     },
+     "effect": 0.037
+    },
+    {
+     "id": "HP:0001321",
+     "name": "Cerebellar hypoplasia",
+     "attention": 0.018,
+     "path": [
+      "Aplasia/Hypoplasia of the cerebellum",
+      "Abnormal cerebellum morphology",
+      "Abnormal metencephalon morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.012,
+      "Behavioral Therapy": -0.0,
+      "Cognitive Stimulation Therapy": 0.001,
+      "Daily Living Skills Training": -0.0,
+      "Neurological Rehabilitation": 0.036,
+      "Physiotherapy": 0.006,
+      "Sensory Integration Therapy": -0.001,
+      "Speech Therapy": 0.001,
+      "Visual Rehabilitation": 0.019
+     },
+     "effect": 0.036
+    },
+    {
+     "id": "HP:0001093",
+     "name": "Optic nerve dysplasia",
+     "attention": 0.038,
+     "path": [
+      "Abnormal optic nerve morphology",
+      "Abnormal fundus morphology",
+      "Abnormal posterior eye segment morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.033,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": -0.01,
+      "Daily Living Skills Training": 0.0,
+      "Neurological Rehabilitation": 0.001,
+      "Physiotherapy": -0.002,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.065
+     },
+     "effect": 0.033
+    },
+    {
+     "id": "HP:0000407",
+     "name": "Sensorineural hearing impairment",
+     "attention": 0.006,
+     "path": [
+      "Hearing abnormality",
+      "Abnormal ear physiology",
+      "Abnormality of the ear"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.006,
+      "Behavioral Therapy": 0.0,
+      "Cognitive Stimulation Therapy": 0.004,
+      "Daily Living Skills Training": 0.001,
+      "Neurological Rehabilitation": 0.032,
+      "Physiotherapy": 0.01,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": 0.003,
+      "Visual Rehabilitation": 0.072
+     },
+     "effect": 0.032
+    }
+   ]
+  },
+  {
+   "index": 79,
+   "gene": "VPS13A",
+   "condition": "VPS13A-related neurodegenerative disease",
+   "condition_in_training": false,
+   "gene_in_training": false,
+   "terms": [
+    "Acanthocytosis",
+    "Anxiety",
+    "Apathy",
+    "Areflexia",
+    "Bilateral tonic-clonic seizure",
+    "Bruxism",
+    "Caudate atrophy",
+    "Chorea",
+    "Dementia",
+    "Depression",
+    "Disinhibition",
+    "Drooling",
+    "Dysphagia",
+    "Dystonia",
+    "Elevated circulating creatine kinase activity",
+    "Emotional lability",
+    "Hyporeflexia",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Lateral ventricle dilatation",
+    "Limb muscle weakness",
+    "Orofacial dyskinesia",
+    "Parkinsonism",
+    "Peripheral axonal neuropathy",
+    "Personality changes",
+    "Pes cavus",
+    "Progressive choreoathetosis",
+    "Psychosis",
+    "Self-mutilation of tongue and lips due to involuntary movements",
+    "Sensory neuropathy",
+    "Skeletal muscle atrophy",
+    "Tics"
+   ],
+   "hidden_rule_terms": [
+    "aggressive behavior",
+    "dysarthria",
+    "hypotonia",
+    "seizure"
+   ],
+   "rule_labels": [
+    "Behavioral Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy",
+    "Speech Therapy"
+   ],
+   "prob": {
+    "Auditory Rehabilitation": 0.006,
+    "Behavioral Therapy": 0.754,
+    "Cognitive Stimulation Therapy": 0.449,
+    "Daily Living Skills Training": 0.02,
+    "Neurological Rehabilitation": 0.23,
+    "Physiotherapy": 0.857,
+    "Sensory Integration Therapy": 0.035,
+    "Speech Therapy": 0.989,
+    "Visual Rehabilitation": 0.02
+   },
+   "threshold": {
+    "Auditory Rehabilitation": 0.31,
+    "Behavioral Therapy": 0.53,
+    "Cognitive Stimulation Therapy": 0.45,
+    "Daily Living Skills Training": 0.09,
+    "Neurological Rehabilitation": 0.21,
+    "Physiotherapy": 0.39,
+    "Sensory Integration Therapy": 0.11,
+    "Speech Therapy": 0.77,
+    "Visual Rehabilitation": 0.93
+   },
+   "predicted": [
+    "Behavioral Therapy",
+    "Neurological Rehabilitation",
+    "Physiotherapy",
+    "Speech Therapy"
+   ],
+   "concepts": [
+    {
+     "id": "HP:0008767",
+     "name": "Self-mutilation of tongue and lips due to involuntary movements",
+     "attention": 0.285,
+     "path": [
+      "Involuntary movements",
+      "Abnormal central motor function",
+      "Abnormal nervous system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.002,
+      "Behavioral Therapy": 0.17,
+      "Cognitive Stimulation Therapy": -0.101,
+      "Daily Living Skills Training": 0.004,
+      "Neurological Rehabilitation": 0.011,
+      "Physiotherapy": -0.022,
+      "Sensory Integration Therapy": 0.007,
+      "Speech Therapy": -0.007,
+      "Visual Rehabilitation": -0.0
+     },
+     "effect": 0.17
+    },
+    {
+     "id": "HP:0100033",
+     "name": "Tics",
+     "attention": 0.026,
+     "path": [
+      "Recurrent maladaptive behavior",
+      "Abnormality of mental function",
+      "Abnormal nervous system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": 0.0,
+      "Behavioral Therapy": 0.09,
+      "Cognitive Stimulation Therapy": 0.033,
+      "Daily Living Skills Training": -0.002,
+      "Neurological Rehabilitation": 0.028,
+      "Physiotherapy": -0.012,
+      "Sensory Integration Therapy": -0.001,
+      "Speech Therapy": -0.003,
+      "Visual Rehabilitation": -0.003
+     },
+     "effect": 0.09
+    },
+    {
+     "id": "HP:0002069",
+     "name": "Bilateral tonic-clonic seizure",
+     "attention": 0.004,
+     "path": [
+      "Abnormal nervous system physiology",
+      "Abnormality of the nervous system",
+      "Phenotypic abnormality"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.002,
+      "Behavioral Therapy": -0.138,
+      "Cognitive Stimulation Therapy": -0.128,
+      "Daily Living Skills Training": 0.004,
+      "Neurological Rehabilitation": -0.124,
+      "Physiotherapy": 0.089,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": 0.017,
+      "Visual Rehabilitation": 0.013
+     },
+     "effect": 0.089
+    },
+    {
+     "id": "HP:0025435",
+     "name": "Increased circulating lactate dehydrogenase concentration",
+     "attention": 0.009,
+     "path": [
+      "Abnormal circulating lactate dehydrogenase concentration",
+      "Abnormal circulating enzyme concentration or activity",
+      "Abnormal enzyme concentration or activity"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.002,
+      "Behavioral Therapy": 0.061,
+      "Cognitive Stimulation Therapy": 0.014,
+      "Daily Living Skills Training": -0.001,
+      "Neurological Rehabilitation": 0.075,
+      "Physiotherapy": 0.006,
+      "Sensory Integration Therapy": 0.004,
+      "Speech Therapy": -0.004,
+      "Visual Rehabilitation": 0.005
+     },
+     "effect": 0.075
+    },
+    {
+     "id": "HP:0000734",
+     "name": "Disinhibition",
+     "attention": 0.015,
+     "path": [
+      "Recurrent maladaptive behavior",
+      "Abnormality of mental function",
+      "Abnormal nervous system physiology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.001,
+      "Behavioral Therapy": 0.07,
+      "Cognitive Stimulation Therapy": 0.027,
+      "Daily Living Skills Training": -0.003,
+      "Neurological Rehabilitation": 0.009,
+      "Physiotherapy": -0.007,
+      "Sensory Integration Therapy": -0.006,
+      "Speech Therapy": -0.002,
+      "Visual Rehabilitation": -0.005
+     },
+     "effect": 0.07
+    },
+    {
+     "id": "HP:0003236",
+     "name": "Elevated circulating creatine kinase activity",
+     "attention": 0.003,
+     "path": [
+      "Abnormal circulating creatine kinase activity",
+      "Abnormal circulating enzyme concentration",
+      "Abnormal circulating protein concentration"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.004,
+      "Behavioral Therapy": 0.049,
+      "Cognitive Stimulation Therapy": 0.138,
+      "Daily Living Skills Training": -0.004,
+      "Neurological Rehabilitation": 0.067,
+      "Physiotherapy": 0.026,
+      "Sensory Integration Therapy": -0.009,
+      "Speech Therapy": 0.0,
+      "Visual Rehabilitation": 0.005
+     },
+     "effect": 0.067
+    },
+    {
+     "id": "HP:0000716",
+     "name": "Depression",
+     "attention": 0.016,
+     "path": [
+      "Abnormal diminished volition",
+      "Abnormal volitional state",
+      "Abnormal affect"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.0,
+      "Behavioral Therapy": 0.056,
+      "Cognitive Stimulation Therapy": 0.021,
+      "Daily Living Skills Training": -0.002,
+      "Neurological Rehabilitation": -0.002,
+      "Physiotherapy": -0.017,
+      "Sensory Integration Therapy": -0.004,
+      "Speech Therapy": -0.002,
+      "Visual Rehabilitation": -0.003
+     },
+     "effect": 0.056
+    },
+    {
+     "id": "HP:0006956",
+     "name": "Lateral ventricle dilatation",
+     "attention": 0.006,
+     "path": [
+      "Ventriculomegaly",
+      "Abnormal cerebral ventricle morphology",
+      "Abnormal brain morphology"
+     ],
+     "delta": {
+      "Auditory Rehabilitation": -0.002,
+      "Behavioral Therapy": -0.084,
+      "Cognitive Stimulation Therapy": -0.097,
+      "Daily Living Skills Training": -0.001,
+      "Neurological Rehabilitation": -0.031,
+      "Physiotherapy": 0.054,
+      "Sensory Integration Therapy": -0.008,
+      "Speech Therapy": -0.0,
+      "Visual Rehabilitation": 0.003
+     },
+     "effect": 0.054
+    }
+   ]
+  }
+ ]
+}

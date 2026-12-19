@@ -1,0 +1,4 @@
+Layers,Skip,Validation_Micro_F1
+2,True,75.49
+3,True,73.97
+3,False,72.74

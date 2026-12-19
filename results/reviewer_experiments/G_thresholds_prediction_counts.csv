@@ -1,0 +1,10 @@
+Therapy,Threshold,Test_positives,Positive_predictions,True_positives
+Auditory Rehabilitation,0.65,138,186,50
+Behavioral Therapy,0.41,223,404,164
+Cognitive Stimulation Therapy,0.57,616,726,559
+Daily Living Skills Training,0.21,1,6,0
+Neurological Rehabilitation,0.43,389,498,276
+Physiotherapy,0.49,541,739,504
+Sensory Integration Therapy,0.35,3,7,0
+Speech Therapy,0.83,124,73,40
+Visual Rehabilitation,0.85,96,50,17

@@ -1,0 +1,19 @@
+HPO graph: 8932 term nodes, 10838 hierarchy edges, 51 trigger nodes removed
+
+VALIDATION SEARCH (seed 42)
+ Layers  Skip  Validation_Micro_F1
+      2  True                75.49
+      3  True                73.97
+      3 False                72.74
+
+HPO-GAT (selected) test Micro-F1, 5 seeds: 70.37 ± 1.09%
+MLP + HPO-ancestor features (no graph):      71.37 ± 0.74%
+
+                                  HPO_GAT  MLP_HPO_ancestors
+F1_Cognitive Stimulation Therapy    84.63              85.00
+F1_Physiotherapy                    77.36              78.41
+F1_Neurological Rehabilitation      74.76              72.08
+F1_Behavioral Therapy               59.04              55.60
+F1_Auditory Rehabilitation          36.93              34.32
+F1_Speech Therapy                   60.03              63.18
+F1_Visual Rehabilitation            33.87              35.20

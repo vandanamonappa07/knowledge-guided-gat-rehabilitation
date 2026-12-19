@@ -1,0 +1,7 @@
+Input,Micro_F1
+Current input (gene + condition + masked phenotype),71.45
+Strict masking (label words removed from condition and phenotype),71.12
+"Masked phenotype only (no gene, no condition)",69.26
+Strictly masked phenotype only,69.21
+Condition name only,64.4
+"Unmasked phenotype (upper bound, labels visible)",85.02

@@ -1,0 +1,9 @@
+Test case 6: Complex cortical dysplasia with other brain malformations 7 (gene TUBB2B)
+  True = predicted therapies: ['Cognitive Stimulation Therapy', 'Neurological Rehabilitation', 'Physiotherapy']
+  Most-attended HPO concepts: Unilateral polymicrogyria (0.41); Frontoparietal cortical dysplasia (0.09); Drooling (0.09); Infantile spasms (0.05); Limited extraocular movements (0.04); Hypoplasia of the brainstem (0.04)
+Test case 8: Dihydropyrimidine dehydrogenase deficiency (gene DPYD)
+  True = predicted therapies: ['Behavioral Therapy', 'Cognitive Stimulation Therapy', 'Neurological Rehabilitation', 'Physiotherapy']
+  Most-attended HPO concepts: Elevated urinary dihydrothymine level (0.16); Uraciluria (0.15); Hypertonia (0.12); Reduced dihydropyrimidine dehydrogenase level (0.11); Microphthalmia (0.10); Autism (0.07)
+Test case 13: RFT1-congenital disorder of glycosylation (gene RFT1)
+  True = predicted therapies: ['Cognitive Stimulation Therapy', 'Neurological Rehabilitation', 'Physiotherapy']
+  Most-attended HPO concepts: Abnormality of the coagulation cascade (0.42); Hyperreflexia (0.06); Severe intellectual disability (0.05); Spasticity (0.05); Adducted thumb (0.04); Pes valgus (0.04)

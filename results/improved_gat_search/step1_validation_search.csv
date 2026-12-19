@@ -1,0 +1,7 @@
+Features,Graph,Skip,Validation_Micro_F1
+BioBERT+scores (original),BioBERT graph (original),False,66.52
+BioBERT+scores (original),BioBERT graph (original),True,71.7
+TFIDF-SVD+scores,TF-IDF graph,False,66.07
+TFIDF-SVD+scores,TF-IDF graph,True,74.13
+TFIDF-SVD+BioBERT+scores,TF-IDF graph,True,73.93
+TFIDF-SVD+scores,BioBERT graph (original),True,73.7

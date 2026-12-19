@@ -1,0 +1,14 @@
+,value
+records,6597
+unique_conditions,3884
+unique_genes,4387
+unique_phenotype_profiles,3565
+unique_label_sets,120
+group_column,group_id
+disease_groups,3590
+unique_omim_ids,3590
+records_per_group_median,1.0
+records_per_group_iqr,1-2
+records_per_group_max,246
+test_genes_also_in_train_pct,46.1
+test_conditions_also_in_train_pct,3.3
