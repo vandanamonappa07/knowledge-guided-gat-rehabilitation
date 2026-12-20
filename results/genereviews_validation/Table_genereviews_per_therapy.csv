@@ -1,0 +1,10 @@
+therapy,genereviews_positive,n,rule_F1,hpo_gat_F1,rule_kappa,hpo_gat_kappa
+Auditory Rehabilitation,92,320,45.57,47.458,0.284,0.274
+Behavioral Therapy,130,320,58.447,57.009,0.38,0.369
+Cognitive Stimulation Therapy,192,320,75.598,75.294,0.305,0.278
+Daily Living Skills Training,221,320,0.0,0.0,0.0,0.0
+Neurological Rehabilitation,171,320,75.862,81.319,0.521,0.569
+Physiotherapy,251,320,76.231,73.171,0.134,0.118
+Sensory Integration Therapy,1,320,0.0,0.0,0.0,-0.006
+Speech Therapy,220,320,34.752,28.782,0.065,0.039
+Visual Rehabilitation,72,320,15.929,45.545,-0.005,0.375

@@ -69,6 +69,8 @@ set the environment variable `BIOCODE_DIR` to use another location.
 | 10 | `22_leakage_check_tfidf.py` | leakage analysis |
 | 11 | `23_hpo_thresholds.py` | thresholds and prediction counts of the HPO-GAT |
 | 12 | `24_explanations.py` | concept-removal explanations for the explanation viewer |
+| 13 | `26_genereviews_validation.py` | agreement of rule labels and HPO-GAT predictions with GeneReviews recommendations |
+| 14 | `27_calibration.py` | calibration (Brier score, ECE, reliability diagram, cross-fitted Platt scaling) |
 | opt. | `17_…`, `18_…`, `25_…` | clinician rating sheets, Google Form response conversion, agreement analysis |
 
 Scripts `05`–`15` are earlier experiments kept for transparency. Script `21` reads results
@@ -85,6 +87,15 @@ cases, the HPO-GAT's predicted therapies and the phenotype concepts each predict
 with a concept-removal test: the concept is removed from the record's text and the knowledge graph and the model is
 re-run. Some dependencies are clinically plausible and others are dataset correlations; the viewer is meant for
 auditing model behaviour, not for clinical use.
+
+## Independent validation with GeneReviews
+
+`26_genereviews_validation.py` compares the rule-derived labels and the HPO-GAT predictions with the
+therapies recommended in the *Treatment of Manifestations* section of GeneReviews chapters
+(146 test diseases, 320 records). Recommendations are identified with regular expressions fixed before
+any comparison. Over seven therapies, Cohen's kappa was 0.35 for HPO-GAT and 0.34 for the rule labels.
+GeneReviews text is not redistributed here (download it from the NCBI Bookshelf FTP); only the derived
+per-chapter labels are included in `results/genereviews_validation/`.
 
 ## Data
 

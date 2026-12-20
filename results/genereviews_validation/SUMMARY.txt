@@ -1,0 +1,39 @@
+PRIMARY (seven therapies, disease-level bootstrap 2,000 resamples):
+                   comparison  micro_F1       F1_CI  kappa    kappa_CI
+          Rule-derived labels    62.247 57.19-67.41  0.335 0.253-0.423
+          HPO-GAT predictions    63.704 59.27-67.77  0.352 0.288-0.420
+Recommend all seven therapies    66.983              0.000            
+    HPO-GAT minus rule labels     1.457   P = 0.565  0.017   P = 0.662
+
+                      therapy  GeneReviews_positive_%  rule_positive_%  hpo_gat_positive_%
+      Auditory Rehabilitation                    28.7             20.6                26.6
+           Behavioral Therapy                    40.6             27.8                26.2
+Cognitive Stimulation Therapy                    60.0             70.6                72.8
+  Neurological Rehabilitation                    53.4             46.2                60.3
+                Physiotherapy                    78.4             67.5                62.5
+               Speech Therapy                    68.8             19.4                15.9
+        Visual Rehabilitation                    22.5             12.8                 9.1
+
+Test records with a GeneReviews chapter: 320 of 865 (37.0%)
+Test disease groups with a GeneReviews chapter: 146 of 539
+GeneReviews chapters used: 138
+Sections: {'treatment_of_manifestations': 135, 'management': 3}
+
+                                  comparison  micro_precision  micro_recall  micro_F1  kappa_pooled
+          Rule-derived labels vs GeneReviews            72.52         45.56     55.96          0.31
+          HPO-GAT predictions vs GeneReviews            72.01         47.26     57.07          0.32
+      Recommend all therapies vs GeneReviews            46.88        100.00     63.83          0.00
+  Rule labels vs GeneReviews (disease level)            73.82         43.66     54.87          0.31
+      HPO-GAT vs GeneReviews (disease level)            72.18         47.45     57.26          0.33
+Recommend all vs GeneReviews (disease level)            46.19        100.00     63.20          0.00
+
+                      therapy  genereviews_positive   n  rule_F1  hpo_gat_F1  rule_kappa  hpo_gat_kappa
+      Auditory Rehabilitation                    92 320    45.57       47.46        0.28           0.27
+           Behavioral Therapy                   130 320    58.45       57.01        0.38           0.37
+Cognitive Stimulation Therapy                   192 320    75.60       75.29        0.31           0.28
+ Daily Living Skills Training                   221 320     0.00        0.00        0.00           0.00
+  Neurological Rehabilitation                   171 320    75.86       81.32        0.52           0.57
+                Physiotherapy                   251 320    76.23       73.17        0.13           0.12
+  Sensory Integration Therapy                     1 320     0.00        0.00        0.00          -0.01
+               Speech Therapy                   220 320    34.75       28.78        0.06           0.04
+        Visual Rehabilitation                    72 320    15.93       45.54       -0.00           0.37

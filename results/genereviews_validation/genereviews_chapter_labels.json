@@ -1,0 +1,2290 @@
+{
+ "NBK97333": {
+  "short": "mdef-cmd",
+  "section": "treatment_of_manifestations",
+  "chars": 6721,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1358": {
+  "short": "cmt",
+  "section": "treatment_of_manifestations",
+  "chars": 3432,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK538938": {
+  "short": "rere-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 4966,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1257": {
+  "short": "men2",
+  "section": "treatment_of_manifestations",
+  "chars": 5841,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK410087": {
+  "short": "coq10-def",
+  "section": "treatment_of_manifestations",
+  "chars": 9033,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK121988": {
+  "short": "nbia-ov",
+  "section": "treatment_of_manifestations",
+  "chars": 5768,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1475": {
+  "short": "ags",
+  "section": "treatment_of_manifestations",
+  "chars": 252,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1450": {
+  "short": "als-overview",
+  "section": "none",
+  "chars": 0,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1493": {
+  "short": "acp",
+  "section": "treatment_of_manifestations",
+  "chars": 4007,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK396098": {
+  "short": "mpph",
+  "section": "treatment_of_manifestations",
+  "chars": 6805,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK368475": {
+  "short": "nephron-ov",
+  "section": "treatment_of_manifestations",
+  "chars": 1276,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK231880": {
+  "short": "sca36",
+  "section": "treatment_of_manifestations",
+  "chars": 1473,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1127": {
+  "short": "clcn7",
+  "section": "treatment_of_manifestations",
+  "chars": 2648,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1525": {
+  "short": "sys-h",
+  "section": "treatment_of_manifestations",
+  "chars": 2819,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK543515": {
+  "short": "sca38",
+  "section": "treatment_of_manifestations",
+  "chars": 1481,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1414": {
+  "short": "myo-dystonia",
+  "section": "treatment_of_manifestations",
+  "chars": 2427,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK92947": {
+  "short": "mpv17-mtdep",
+  "section": "treatment_of_manifestations",
+  "chars": 8700,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1218": {
+  "short": "tay-sachs",
+  "section": "treatment_of_manifestations",
+  "chars": 4095,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1473": {
+  "short": "mga3",
+  "section": "treatment_of_manifestations",
+  "chars": 6665,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK611655": {
+  "short": "apds",
+  "section": "treatment_of_manifestations",
+  "chars": 12085,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1438": {
+  "short": "sca17",
+  "section": "treatment_of_manifestations",
+  "chars": 311,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK594825": {
+  "short": "foxp1",
+  "section": "treatment_of_manifestations",
+  "chars": 9535,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 1,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1756": {
+  "short": "sds",
+  "section": "treatment_of_manifestations",
+  "chars": 3080,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK608563": {
+  "short": "aars2-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 3212,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK274565": {
+  "short": "mdel16p12_2",
+  "section": "treatment_of_manifestations",
+  "chars": 8180,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK304142": {
+  "short": "chchd10-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 1469,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK620406": {
+  "short": "rab32-pd",
+  "section": "treatment_of_manifestations",
+  "chars": 3205,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1417": {
+  "short": "rp-overview",
+  "section": "treatment_of_manifestations",
+  "chars": 4233,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK458647": {
+  "short": "satb2-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 6651,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK425926": {
+  "short": "tps",
+  "section": "treatment_of_manifestations",
+  "chars": 3278,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1221": {
+  "short": "pnknd",
+  "section": "treatment_of_manifestations",
+  "chars": 535,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK447920": {
+  "short": "potocki-lupski",
+  "section": "treatment_of_manifestations",
+  "chars": 5358,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1462": {
+  "short": "eds6",
+  "section": "treatment_of_manifestations",
+  "chars": 2052,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1530": {
+  "short": "hpe-overview",
+  "section": "none",
+  "chars": 0,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK540448": {
+  "short": "wdr26-id",
+  "section": "treatment_of_manifestations",
+  "chars": 6427,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1488": {
+  "short": "phts",
+  "section": "treatment_of_manifestations",
+  "chars": 9537,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK575630": {
+  "short": "mc-def",
+  "section": "treatment_of_manifestations",
+  "chars": 12525,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1287": {
+  "short": "hps",
+  "section": "treatment_of_manifestations",
+  "chars": 4152,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK550349": {
+  "short": "fructose1-6-def",
+  "section": "treatment_of_manifestations",
+  "chars": 11092,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1168": {
+  "short": "cms",
+  "section": "treatment_of_manifestations",
+  "chars": 4337,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1334": {
+  "short": "kms",
+  "section": "treatment_of_manifestations",
+  "chars": 10755,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1397": {
+  "short": "xp",
+  "section": "treatment_of_manifestations",
+  "chars": 3049,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK350554": {
+  "short": "tubulin-ov",
+  "section": "none",
+  "chars": 0,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK575927": {
+  "short": "setd2-ndd",
+  "section": "treatment_of_manifestations",
+  "chars": 9205,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1434": {
+  "short": "deafness-overview",
+  "section": "management",
+  "chars": 14535,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1328": {
+  "short": "cbl",
+  "section": "treatment_of_manifestations",
+  "chars": 8263,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1676": {
+  "short": "fg",
+  "section": "treatment_of_manifestations",
+  "chars": 7805,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK546574": {
+  "short": "mps3",
+  "section": "treatment_of_manifestations",
+  "chars": 14612,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK626079": {
+  "short": "dystonia-comb-ov",
+  "section": "management",
+  "chars": 2968,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1104": {
+  "short": "cdls",
+  "section": "treatment_of_manifestations",
+  "chars": 9870,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK268648": {
+  "short": "rob-ad",
+  "section": "treatment_of_manifestations",
+  "chars": 885,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK587318": {
+  "short": "sost",
+  "section": "treatment_of_manifestations",
+  "chars": 2472,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1133": {
+  "short": "loeys-dietz",
+  "section": "treatment_of_manifestations",
+  "chars": 5107,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK541503": {
+  "short": "fkbp14-keds",
+  "section": "treatment_of_manifestations",
+  "chars": 2086,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1393": {
+  "short": "opd",
+  "section": "treatment_of_manifestations",
+  "chars": 2267,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1203": {
+  "short": "kss",
+  "section": "treatment_of_manifestations",
+  "chars": 4523,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK589232": {
+  "short": "rnu4atac-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 5526,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK619247": {
+  "short": "smith-kingsmore",
+  "section": "treatment_of_manifestations",
+  "chars": 9742,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1229": {
+  "short": "prion",
+  "section": "treatment_of_manifestations",
+  "chars": 1201,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK537721": {
+  "short": "syngap1-id",
+  "section": "treatment_of_manifestations",
+  "chars": 4703,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK453433": {
+  "short": "iso-def",
+  "section": "treatment_of_manifestations",
+  "chars": 1899,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK26471": {
+  "short": "alpers",
+  "section": "treatment_of_manifestations",
+  "chars": 11717,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1231": {
+  "short": "mma",
+  "section": "treatment_of_manifestations",
+  "chars": 16239,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1154": {
+  "short": "aoa2",
+  "section": "treatment_of_manifestations",
+  "chars": 432,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1482": {
+  "short": "cohen",
+  "section": "treatment_of_manifestations",
+  "chars": 7968,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK488189": {
+  "short": "asah1",
+  "section": "treatment_of_manifestations",
+  "chars": 4177,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1421": {
+  "short": "bgc",
+  "section": "none",
+  "chars": 0,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK327153": {
+  "short": "baraitser-winter",
+  "section": "treatment_of_manifestations",
+  "chars": 7668,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK426063": {
+  "short": "pura-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 11804,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1315": {
+  "short": "x-ald",
+  "section": "treatment_of_manifestations",
+  "chars": 9126,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK343782": {
+  "short": "ltbp4-cutis-laxa",
+  "section": "treatment_of_manifestations",
+  "chars": 1903,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK242617": {
+  "short": "perrault",
+  "section": "treatment_of_manifestations",
+  "chars": 2994,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK549920": {
+  "short": "tangier",
+  "section": "treatment_of_manifestations",
+  "chars": 1068,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK45978": {
+  "short": "spg3a",
+  "section": "treatment_of_manifestations",
+  "chars": 3389,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK56080": {
+  "short": "fahn",
+  "section": "treatment_of_manifestations",
+  "chars": 3995,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1319": {
+  "short": "msud",
+  "section": "treatment_of_manifestations",
+  "chars": 14469,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1375": {
+  "short": "hi",
+  "section": "none",
+  "chars": 0,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK620407": {
+  "short": "ppp1r21-ndd",
+  "section": "treatment_of_manifestations",
+  "chars": 8204,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK571223": {
+  "short": "pdhc-def-ov",
+  "section": "treatment_of_manifestations",
+  "chars": 5931,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK447257": {
+  "short": "trio-id",
+  "section": "treatment_of_manifestations",
+  "chars": 6838,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1209": {
+  "short": "dfna2",
+  "section": "treatment_of_manifestations",
+  "chars": 1003,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1354": {
+  "short": "mcleod",
+  "section": "treatment_of_manifestations",
+  "chars": 2063,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK625359": {
+  "short": "uba5-ndd",
+  "section": "treatment_of_manifestations",
+  "chars": 8445,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1176": {
+  "short": "nijmegen",
+  "section": "treatment_of_manifestations",
+  "chars": 2033,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1387": {
+  "short": "chac",
+  "section": "treatment_of_manifestations",
+  "chars": 3125,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK304122": {
+  "short": "spr-def",
+  "section": "treatment_of_manifestations",
+  "chars": 10410,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK575836": {
+  "short": "clcn4-ndd",
+  "section": "treatment_of_manifestations",
+  "chars": 7636,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1458": {
+  "short": "ctlm",
+  "section": "treatment_of_manifestations",
+  "chars": 16110,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK425723": {
+  "short": "myhre",
+  "section": "treatment_of_manifestations",
+  "chars": 10988,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK425223": {
+  "short": "suclg1-mtddepl",
+  "section": "treatment_of_manifestations",
+  "chars": 907,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK538937": {
+  "short": "m-sulfatase-def",
+  "section": "treatment_of_manifestations",
+  "chars": 3398,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK592681": {
+  "short": "serine-def",
+  "section": "treatment_of_manifestations",
+  "chars": 9675,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1355": {
+  "short": "myotonia-c",
+  "section": "treatment_of_manifestations",
+  "chars": 1805,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1114": {
+  "short": "weill-ms",
+  "section": "treatment_of_manifestations",
+  "chars": 1628,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1124": {
+  "short": "noonan",
+  "section": "treatment_of_manifestations",
+  "chars": 6353,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1428": {
+  "short": "ncl",
+  "section": "treatment_of_manifestations",
+  "chars": 2711,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK396257": {
+  "short": "clpb-def",
+  "section": "treatment_of_manifestations",
+  "chars": 7772,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK475802": {
+  "short": "sd-thes",
+  "section": "treatment_of_manifestations",
+  "chars": 2896,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1348": {
+  "short": "cfeom",
+  "section": "treatment_of_manifestations",
+  "chars": 2148,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK542807": {
+  "short": "grin1-ndd",
+  "section": "treatment_of_manifestations",
+  "chars": 7163,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK22301": {
+  "short": "dkc",
+  "section": "treatment_of_manifestations",
+  "chars": 3902,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1150": {
+  "short": "hops",
+  "section": "treatment_of_manifestations",
+  "chars": 7549,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK589231": {
+  "short": "plpbp-def",
+  "section": "treatment_of_manifestations",
+  "chars": 13198,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1449": {
+  "short": "xlmr",
+  "section": "treatment_of_manifestations",
+  "chars": 5514,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1363": {
+  "short": "bbs",
+  "section": "treatment_of_manifestations",
+  "chars": 5325,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK43797": {
+  "short": "aec",
+  "section": "treatment_of_manifestations",
+  "chars": 2068,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1325": {
+  "short": "joubert",
+  "section": "treatment_of_manifestations",
+  "chars": 3252,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1507": {
+  "short": "costello",
+  "section": "treatment_of_manifestations",
+  "chars": 13959,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1455": {
+  "short": "craniosynostosis",
+  "section": "treatment_of_manifestations",
+  "chars": 7351,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK2534": {
+  "short": "flnb-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 1743,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK615089": {
+  "short": "mthfr-homocystinuria",
+  "section": "treatment_of_manifestations",
+  "chars": 11002,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK487393": {
+  "short": "mtdna-md-ov",
+  "section": "treatment_of_manifestations",
+  "chars": 5353,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK49247": {
+  "short": "hsan2",
+  "section": "treatment_of_manifestations",
+  "chars": 796,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK84550": {
+  "short": "chh",
+  "section": "treatment_of_manifestations",
+  "chars": 3215,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK487886": {
+  "short": "kbgs",
+  "section": "treatment_of_manifestations",
+  "chars": 8065,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1151": {
+  "short": "bcns",
+  "section": "treatment_of_manifestations",
+  "chars": 2310,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1138": {
+  "short": "ataxias",
+  "section": "treatment_of_manifestations",
+  "chars": 2598,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1142": {
+  "short": "epm1",
+  "section": "treatment_of_manifestations",
+  "chars": 4446,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK51784": {
+  "short": "args-aciduria",
+  "section": "treatment_of_manifestations",
+  "chars": 16427,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK55061": {
+  "short": "gsd9",
+  "section": "treatment_of_manifestations",
+  "chars": 2226,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK583038": {
+  "short": "pi4ka",
+  "section": "treatment_of_manifestations",
+  "chars": 2687,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK525917": {
+  "short": "kcnt1-epilepsy",
+  "section": "treatment_of_manifestations",
+  "chars": 5542,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1137": {
+  "short": "cherubism",
+  "section": "treatment_of_manifestations",
+  "chars": 2667,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK608430": {
+  "short": "kagami-ogata",
+  "section": "treatment_of_manifestations",
+  "chars": 3087,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1467": {
+  "short": "pendred",
+  "section": "treatment_of_manifestations",
+  "chars": 1740,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1381": {
+  "short": "aic",
+  "section": "treatment_of_manifestations",
+  "chars": 6462,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1365": {
+  "short": "amish-mcph",
+  "section": "treatment_of_manifestations",
+  "chars": 7831,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1207": {
+  "short": "alport",
+  "section": "treatment_of_manifestations",
+  "chars": 2753,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK7047": {
+  "short": "diamond-b",
+  "section": "treatment_of_manifestations",
+  "chars": 7885,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1437": {
+  "short": "thdrd",
+  "section": "treatment_of_manifestations",
+  "chars": 2796,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1258": {
+  "short": "cach",
+  "section": "treatment_of_manifestations",
+  "chars": 322,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK561282": {
+  "short": "ddx3x-ndd",
+  "section": "treatment_of_manifestations",
+  "chars": 6010,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK274566": {
+  "short": "tbc1d24-dis",
+  "section": "treatment_of_manifestations",
+  "chars": 6946,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK131811": {
+  "short": "coffin-siris",
+  "section": "treatment_of_manifestations",
+  "chars": 8880,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK623293": {
+  "short": "tpk1-def",
+  "section": "treatment_of_manifestations",
+  "chars": 10199,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1318": {
+  "short": "gefs",
+  "section": "treatment_of_manifestations",
+  "chars": 7302,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK299312": {
+  "short": "riboflavin-tn",
+  "section": "treatment_of_manifestations",
+  "chars": 8049,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1443": {
+  "short": "fsh",
+  "section": "treatment_of_manifestations",
+  "chars": 1462,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1509": {
+  "short": "hsp",
+  "section": "treatment_of_manifestations",
+  "chars": 3401,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK25442": {
+  "short": "ea1",
+  "section": "treatment_of_manifestations",
+  "chars": 8336,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK1497": {
+  "short": "rett",
+  "section": "treatment_of_manifestations",
+  "chars": 9241,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 1,
+   "Cognitive Stimulation Therapy": 1,
+   "Daily Living Skills Training": 1,
+   "Neurological Rehabilitation": 1,
+   "Physiotherapy": 1,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 1,
+   "Visual Rehabilitation": 1
+  }
+ },
+ "NBK1217": {
+  "short": "ucd-overview",
+  "section": "management",
+  "chars": 10627,
+  "labels": {
+   "Auditory Rehabilitation": 0,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ },
+ "NBK84112": {
+  "short": "dnmt1-ddsn",
+  "section": "treatment_of_manifestations",
+  "chars": 957,
+  "labels": {
+   "Auditory Rehabilitation": 1,
+   "Behavioral Therapy": 0,
+   "Cognitive Stimulation Therapy": 0,
+   "Daily Living Skills Training": 0,
+   "Neurological Rehabilitation": 0,
+   "Physiotherapy": 0,
+   "Sensory Integration Therapy": 0,
+   "Speech Therapy": 0,
+   "Visual Rehabilitation": 0
+  }
+ }
+}

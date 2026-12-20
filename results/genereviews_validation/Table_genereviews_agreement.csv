@@ -1,0 +1,7 @@
+comparison,micro_precision,micro_recall,micro_F1,kappa_pooled
+Rule-derived labels vs GeneReviews,72.524,45.556,55.96,0.31
+HPO-GAT predictions vs GeneReviews,72.009,47.259,57.066,0.317
+Recommend all therapies vs GeneReviews,46.875,100.0,63.83,0.0
+Rule labels vs GeneReviews (disease level),73.816,43.657,54.865,0.313
+HPO-GAT vs GeneReviews (disease level),72.18,47.446,57.256,0.325
+Recommend all vs GeneReviews (disease level),46.195,100.0,63.196,0.0

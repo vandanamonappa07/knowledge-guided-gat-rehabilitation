@@ -1,0 +1,5 @@
+comparison,micro_F1,F1_CI,kappa,kappa_CI
+Rule-derived labels,62.247,57.19-67.41,0.335,0.253-0.423
+HPO-GAT predictions,63.704,59.27-67.77,0.352,0.288-0.420
+Recommend all seven therapies,66.983,,0.0,
+HPO-GAT minus rule labels,1.457,P = 0.565,0.017,P = 0.662
