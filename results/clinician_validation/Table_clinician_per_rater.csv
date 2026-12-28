@@ -1,0 +1,4 @@
+Rater,Specialty,Years,Yes_rate,HPO_GAT_kappa,HPO_GAT_precision,Rules_kappa
+Clinician 1,Psychiatrist,18,0.8,0.093,89.873,0.065
+Clinician 2,Psychiatrist,10,0.681,0.208,88.608,0.27
+Clinician 3,Rehabilitation Physician,30,0.522,0.389,86.076,0.39

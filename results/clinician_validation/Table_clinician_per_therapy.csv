@@ -1,0 +1,10 @@
+Therapy,Majority_yes_rate,Fleiss_kappa,HPO_GAT_kappa,Rules_kappa
+Auditory Rehabilitation,0.667,0.018,0.073,0.143
+Behavioral Therapy,0.3,0.095,0.098,0.923
+Cognitive Stimulation Therapy,0.767,0.466,0.328,0.757
+Daily Living Skills Training,0.833,-0.371,0.0,0.014
+Neurological Rehabilitation,0.833,0.514,0.333,0.094
+Physiotherapy,0.967,0.04,0.149,0.067
+Sensory Integration Therapy,0.467,-0.067,0.009,0.085
+Speech Therapy,0.833,0.408,0.115,0.095
+Visual Rehabilitation,0.433,0.244,0.254,0.254

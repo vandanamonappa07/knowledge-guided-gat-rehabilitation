@@ -71,6 +71,7 @@ set the environment variable `BIOCODE_DIR` to use another location.
 | 12 | `24_explanations.py` | concept-removal explanations for the explanation viewer |
 | 13 | `26_genereviews_validation.py` | agreement of rule labels and HPO-GAT predictions with GeneReviews recommendations |
 | 14 | `27_calibration.py` | calibration (Brier score, ECE, reliability diagram, cross-fitted Platt scaling) |
+| 28 | 28_clinician_agreement.py | Agreement of HPO-GAT and rule labels with three clinicians (results/clinician_validation/) |
 | opt. | `17_…`, `18_…`, `25_…` | clinician rating sheets, Google Form response conversion, agreement analysis |
 
 Scripts `05`–`15` are earlier experiments kept for transparency. Script `21` reads results

@@ -1,0 +1,22 @@
+3 clinicians, 30 cases. Fleiss kappa overall 0.22. Majority yes rate 0.68; HPO-GAT 0.29; rules 0.27.
+       Method    F1  Precision  Recall  Kappa  F1_lo  F1_hi  Kappa_lo  Kappa_hi
+      HPO-GAT 53.44      88.61   38.25   0.21  46.53  60.00      0.13      0.30
+        Rules 54.69      95.89   38.25   0.26  47.01  62.04      0.19      0.34
+Recommend all 80.79      67.78  100.00   0.00    NaN    NaN       NaN       NaN
+Kappa difference HPO-GAT - rules: -0.05, two-sided bootstrap P = 0.16
+
+                      Therapy  Majority_yes_rate  Fleiss_kappa  HPO_GAT_kappa  Rules_kappa
+      Auditory Rehabilitation               0.67          0.02           0.07         0.14
+           Behavioral Therapy               0.30          0.10           0.10         0.92
+Cognitive Stimulation Therapy               0.77          0.47           0.33         0.76
+ Daily Living Skills Training               0.83         -0.37           0.00         0.01
+  Neurological Rehabilitation               0.83          0.51           0.33         0.09
+                Physiotherapy               0.97          0.04           0.15         0.07
+  Sensory Integration Therapy               0.47         -0.07           0.01         0.08
+               Speech Therapy               0.83          0.41           0.11         0.10
+        Visual Rehabilitation               0.43          0.24           0.25         0.25
+
+      Rater                Specialty  Years  Yes_rate  HPO_GAT_kappa  HPO_GAT_precision  Rules_kappa
+Clinician 1             Psychiatrist     18      0.80           0.09              89.87         0.07
+Clinician 2             Psychiatrist     10      0.68           0.21              88.61         0.27
+Clinician 3 Rehabilitation Physician     30      0.52           0.39              86.08         0.39
